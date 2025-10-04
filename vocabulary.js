@@ -73,7 +73,72 @@ const vocabulary = [
     kanji: "家族",
     kana_hira: "かぞく",
     english: "family"
-  }
+  },
+  {
+  kanji: "家族",
+  kana_hira: "かぞく",
+  english: "family"
+  },
+  {
+  kanji: "国",
+  kana_hira: "くに",
+  english: "country"
+  },
+  {
+  kanji: "仕事",
+  kana_hira: "しごと",
+  english: "job; work"
+  },
+  {
+  kanji: "上野",
+  kana_hira: "うえの",
+  english: "Ueno"
+  },
+  {
+  kanji: "公園",
+  kana_hira: "こうえん",
+  english: "park"
+  },
+  {
+  kanji: "浅草",
+  kana_hira: "あさくさ",
+  english: "Asakusa"
+  },
+{
+  kanji: "お寺",
+  kana_hira: "おてら",
+  english: "temple (Buddhist)"
+},
+{
+  kanji: "神社",
+  kana_hira: "じんじゃ",
+  english: "shrine"
+},
+{
+  kanji: "横浜",
+  kana_hira: "よこはま",
+  english: "Yokohama"
+},
+{
+  kanji: "秋葉原",
+  kana_hira: "あきはばら",
+  english: "Akihabara"
+},
+{
+  kanji: "病院",
+  kana_hira: "びょういん",
+  english: "hospital"
+},
+{
+  kanji: "薬局",
+  kana_hira: "やっきょく",
+  english: "pharmacy; drugstore"
+},
+{
+  kanji: "病気",
+  kana_hira: "びょうき",
+  english: "sick; illness"
+}  
 ];
 
 // Export if needed for module usage

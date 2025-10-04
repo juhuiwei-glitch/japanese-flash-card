@@ -59,6 +59,7 @@ main {
   justify-content: center;
   align-items: center;
   font-size: 2em;
+  text-align: center;   /* <- keeps multi-line text centered */
 }
 .card-front {
   z-index: 2;
